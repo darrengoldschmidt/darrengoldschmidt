@@ -6,7 +6,7 @@ I'm an **Applied AI Engineer**. I design and ship production AI systems end-to-e
 
 **🗂️ [Planner Dashboard + MCP server](https://github.com/darrengoldschmidt/planner-dashboard)** — An AI-native task manager with a custom **MCP server exposing 53 tools**, so Claude Code, Cursor, and Claude Desktop can read and write tasks directly. Hand-rolled vanilla-TS frontend, Fastify + Supabase backend, local (SQLite/stdio) and cloud (Postgres/HTTP) parity from one codebase. Live: [planner-dashboard-one.vercel.app](https://planner-dashboard-one.vercel.app)
 
-**🤖 [AI Marketing Agent Team](https://github.com/darrengoldschmidt/ai-marketing-agent-team)** — A **7-agent Meta-ads system** where every handoff is validated against a JSON Schema before the next agent runs. Single chokepoint for all side effects, two-step PAUSED-by-default approval, and HMAC-signed email approval links via Supabase edge functions. Includes a dependency-free, stdlib-only JSON Schema 2020-12 validator.
+**🤖 [AI Marketing Agent Team](https://github.com/darrengoldschmidt/ai-marketing-agent-team)** — A **10-agent Meta-ads system** where every handoff is validated against a JSON Schema before the next agent runs. Single chokepoint for all side effects, two-step PAUSED-by-default approval, and HMAC-signed email approval links via Supabase edge functions. Includes a dependency-free, stdlib-only JSON Schema 2020-12 validator.
 
 **🖥️ [Desktop Overlay (Tauri 2.0 + Rust)](https://github.com/darrengoldschmidt/desktop-overlay)** — A native Windows screen-censoring app that ships as a tiny ~5 MB signed binary, with global hotkeys, click-through mode, and persistent layouts.
 
